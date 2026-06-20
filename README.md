@@ -1,1 +1,1 @@
-# NJXHackathon
+# NJx Hackathon
